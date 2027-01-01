@@ -38,8 +38,4 @@ Personal project in Ignition 8.3 Perspective. Ten simulated wellsites, all built
 | `tags/TankBattery-udt.json` | The UDT definition |
 | `images/` | Screenshots from the running gateway |
 
-## How this was built
-
-I built the UDT, the tags, the alarms, the roles and the first views myself while learning Ignition, with an AI assistant (Claude) as tutor for the simulation script. The overview screen shown here was restyled with AI help.
-
 Marouane Baid, Calgary. [marouanebaid.com](https://marouanebaid.com/)
