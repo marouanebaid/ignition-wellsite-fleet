@@ -1,0 +1,335 @@
+[
+  {
+    "name": "TankBattery",
+    "tagType": "UdtType",
+    "typeId": "",
+    "tags": [
+      {
+        "name": "Tank_Battery",
+        "tagType": "Folder",
+        "tags": [
+          {
+            "name": "AT-101",
+            "tagType": "AtomicTag",
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "Float4",
+            "name": "Capacity",
+            "tagType": "AtomicTag",
+            "value": 500.0,
+            "valueSource": "memory"
+          },
+          {
+            "name": "FT-101",
+            "tagType": "AtomicTag",
+            "value": 0,
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "Boolean",
+            "defaultValue": false,
+            "name": "HS-101",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "Boolean",
+            "defaultValue": false,
+            "name": "LSHH-101",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "memory"
+          },
+          {
+            "alarms": [
+              {
+                "anyChange": false,
+                "displayPath": "",
+                "label": "",
+                "mode": "AboveValue",
+                "name": "High Fill",
+                "setpointA": 85.0,
+                "setpointB": 90.0,
+                "timeOnDelaySeconds": 10.0
+              }
+            ],
+            "dataType": "Float4",
+            "historicalDeadband": 0.5,
+            "historyEnabled": true,
+            "historyMaxAge": 15,
+            "historyMaxAgeUnits": "MIN",
+            "historyProvider": "IgnitionHistorian",
+            "name": "LT-101",
+            "tagType": "AtomicTag",
+            "value": 23.666666,
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "Float8",
+            "defaultValue": 12.0,
+            "name": "LT-101_mA",
+            "tagType": "AtomicTag",
+            "value": 7.786666666664079,
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "Boolean",
+            "defaultValue": false,
+            "name": "P-101_CMD",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "Boolean",
+            "defaultValue": false,
+            "name": "P-101_RUN",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "memory"
+          },
+          {
+            "name": "PLC",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Level_Stuck",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Reset",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Float8",
+                "defaultValue": 0.0,
+                "name": "Run_Seconds",
+                "tagType": "AtomicTag",
+                "value": 0.0,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Float8",
+                "defaultValue": 80.0,
+                "name": "Start_SP",
+                "readPermissions": {
+                  "securityLevels": [
+                    {
+                      "children": [],
+                      "name": "Authenticated"
+                    }
+                  ],
+                  "type": "AnyOf"
+                },
+                "tagType": "AtomicTag",
+                "value": 80.0,
+                "valueSource": "memory",
+                "writePermissions": {
+                  "securityLevels": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [],
+                              "name": "Administrator"
+                            },
+                            {
+                              "children": [],
+                              "name": "Engineer"
+                            }
+                          ],
+                          "name": "Roles"
+                        }
+                      ],
+                      "name": "Authenticated"
+                    }
+                  ],
+                  "type": "AnyOf"
+                }
+              },
+              {
+                "dataType": "Float8",
+                "defaultValue": 15.0,
+                "name": "Stop_SP",
+                "tagType": "AtomicTag",
+                "value": 15.0,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Float8",
+                "defaultValue": 0.0,
+                "name": "Stuck_Minutes",
+                "tagType": "AtomicTag",
+                "value": 30.0,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Float8",
+                "defaultValue": 50.0,
+                "name": "Stuck_Ref",
+                "tagType": "AtomicTag",
+                "value": 21.666666666650503,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "String",
+                "defaultValue": "",
+                "name": "Trip_Reason",
+                "tagType": "AtomicTag",
+                "value": "",
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Tripped",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              }
+            ]
+          },
+          {
+            "dataType": "Float4",
+            "defaultValue": 600.0,
+            "name": "PT-101",
+            "tagType": "AtomicTag",
+            "value": 0.0,
+            "valueSource": "memory"
+          },
+          {
+            "name": "Sim",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Block_Pipe",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Leak",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "LT_Frozen",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "LT_Wire_Cut",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Motor_Dead",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Overflow",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Float8",
+                "defaultValue": 50.0,
+                "name": "Real_Level",
+                "tagType": "AtomicTag",
+                "value": 23.666666666650492,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Float8",
+                "defaultValue": 300.0,
+                "name": "Speed",
+                "tagType": "AtomicTag",
+                "value": 300.0,
+                "valueSource": "memory"
+              }
+            ]
+          },
+          {
+            "name": "SIS",
+            "tagType": "Folder",
+            "tags": [
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Pump_Stop",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              },
+              {
+                "dataType": "Boolean",
+                "defaultValue": false,
+                "name": "Reset",
+                "tagType": "AtomicTag",
+                "value": false,
+                "valueSource": "memory"
+              }
+            ]
+          },
+          {
+            "dataType": "Float4",
+            "name": "TT-101",
+            "tagType": "AtomicTag",
+            "value": null,
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "Float4",
+            "expression": "({[.]LT-101}*{[.]Capacity})/100",
+            "name": "Volume_m3",
+            "tagType": "AtomicTag",
+            "valueSource": "expr"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "XV-101",
+            "tagType": "AtomicTag",
+            "value": true,
+            "valueSource": "memory"
+          },
+          {
+            "dataType": "Boolean",
+            "name": "ZSC-101",
+            "tagType": "AtomicTag",
+            "value": false,
+            "valueSource": "memory"
+          }
+        ]
+      }
+    ]
+  }
+]
